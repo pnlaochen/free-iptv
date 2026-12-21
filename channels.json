@@ -1,0 +1,598 @@
+{
+ "source": "itouchtv (触电系融媒 App)",
+ "generated_at": "2026-12-21",
+ "total": 58,
+ "ok": 58,
+ "channels": [
+  {
+   "id": 1182,
+   "key": "gdws",
+   "name": "广东卫视",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576144284.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 1183,
+   "key": "gdzj",
+   "name": "广东珠江",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576200997.jpg",
+   "branch": "mj5",
+   "status": "ok"
+  },
+  {
+   "id": 1184,
+   "key": "gdty",
+   "name": "广东体育",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576201161.jpg",
+   "branch": "mj5",
+   "status": "ok"
+  },
+  {
+   "id": 1185,
+   "key": "gdms",
+   "name": "广东民生",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576201024.jpg",
+   "branch": "mj5",
+   "status": "ok"
+  },
+  {
+   "id": 1186,
+   "key": "gdxw",
+   "name": "广东新闻",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576201006.jpg",
+   "branch": "mj5",
+   "status": "ok"
+  },
+  {
+   "id": 1187,
+   "key": "jjkt",
+   "name": "嘉佳卡通",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576201060.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 1191,
+   "key": "dawanqu_haiwai",
+   "name": "大湾区卫视（海外版）",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576201068.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 1197,
+   "key": "dawanqu",
+   "name": "大湾区卫视",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576201015.jpg",
+   "branch": "mj5",
+   "status": "ok"
+  },
+  {
+   "id": 1198,
+   "key": "gd4k",
+   "name": "广东4K超高清",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-03/65395e8b3ed64361OSS1585035077.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 1199,
+   "key": "gdys",
+   "name": "广东影视",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576201045.jpg",
+   "branch": "mj7",
+   "status": "ok"
+  },
+  {
+   "id": 1200,
+   "key": "gdse",
+   "name": "广东少儿",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-12/65395e8b3ed64361OSS1576201053.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2510,
+   "key": "lingnanxiqu",
+   "name": "岭南戏曲",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf0/mc/2025-12/7bc254a507785288OSS1764819257.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2567,
+   "key": "gdws4k",
+   "name": "广东卫视4K",
+   "group": "广东省级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf0/mc/2026/03/03/222_17qsuc2hl7g.png",
+   "branch": "mj40",
+   "status": "ok"
+  },
+  {
+   "id": 1175,
+   "key": "guangzhou",
+   "name": "广州综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf173/mc/2024-08/86757b9b887fb023OSS1724310950.jpg",
+   "branch": "mj40",
+   "status": "ok"
+  },
+  {
+   "id": 1176,
+   "key": "guangzhou_news",
+   "name": "广州新闻",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf173/mc/2024-08/5e19c8e010de0e7dOSS1724310962.jpg",
+   "branch": "mj40",
+   "status": "ok"
+  },
+  {
+   "id": 1206,
+   "key": "shenzhen",
+   "name": "深圳卫视",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf0/mc/2024-09/0898dde18f399dcaOSS1727601593.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 1224,
+   "key": "chaozhou",
+   "name": "潮州新闻综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf173/mc/2024-10/c969878adafde59cOSS1727751143.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 1239,
+   "key": "zhongshan",
+   "name": "中山综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf173/mc/2024-08/2bcf7e15ed0cf97fOSS1724395042.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 1247,
+   "key": "maoming",
+   "name": "茂名综合",
+   "group": "广东市级",
+   "logo": "https://gaozhou-p2-cloud.itouchtv.cn/upload/new-mc/2021-01/be7d4941a00a4e09OSS1611128188.jpg",
+   "branch": "mj1097",
+   "status": "ok"
+  },
+  {
+   "id": 1248,
+   "key": "jiangmen",
+   "name": "江门综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/20180511/DA7QEmTxhr1526029286.jpg",
+   "branch": "mj1097",
+   "status": "ok"
+  },
+  {
+   "id": 1258,
+   "key": "yangjiang",
+   "name": "阳江综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/20171214/yKD3PY68Fb1513240790.jpg",
+   "branch": "mj21",
+   "status": "ok"
+  },
+  {
+   "id": 1261,
+   "key": "shanwei",
+   "name": "汕尾新闻综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf173/mc/2024-09/e42a4c1114a3ae8eOSS1727612291.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2386,
+   "key": "shaoguan",
+   "name": "韶关新闻综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf173/mc/2024-09/3e68fe6cf8ca4423OSS1725417389.png",
+   "branch": "mj65",
+   "status": "ok"
+  },
+  {
+   "id": 2389,
+   "key": "yunfu",
+   "name": "云浮综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/20180511/PeaKe7e6bt1526029708.png",
+   "branch": "mj55",
+   "status": "ok"
+  },
+  {
+   "id": 2395,
+   "key": "dongguan",
+   "name": "东莞新闻综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf0/mc/2024-09/9a0a6cdc9ada6125OSS1727601979.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2397,
+   "key": "zhuhai",
+   "name": "珠海新闻综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/20180718/y2TY384yG51531900970.jpg",
+   "branch": "mj55",
+   "status": "ok"
+  },
+  {
+   "id": 2400,
+   "key": "qingyuan",
+   "name": "清远新闻综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf173/mc/2024-09/99a0e469620e4f82OSS1725417001.jpg",
+   "branch": "mj1097",
+   "status": "ok"
+  },
+  {
+   "id": 2401,
+   "key": "meizhou",
+   "name": "梅州综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf173/mc/2024-09/74e9aa0ffee95906OSS1727258604.png",
+   "branch": "mj1097",
+   "status": "ok"
+  },
+  {
+   "id": 2505,
+   "key": "yangjiang2",
+   "name": "阳江综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2021-02/2a7b597cbe641059OSS1613729400.png",
+   "branch": "mj1102",
+   "status": "ok"
+  },
+  {
+   "id": 2396,
+   "key": "huizhou",
+   "name": "惠州新闻综合",
+   "group": "广东市级",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/20180511/PTAQW5MsDZ1526029676.png",
+   "branch": "mj21",
+   "status": "ok"
+  },
+  {
+   "id": 2404,
+   "key": "huidong",
+   "name": "惠东综合频道",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-02/07d1bda84d5f9badOSS1582605695.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2405,
+   "key": "kaiping",
+   "name": "开平综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/20181015/4Aywjwbczy1539592173.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2413,
+   "key": "haifeng",
+   "name": "海丰县广播电视台",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/20190424/TZcpDARhxy1556098130.jpg",
+   "branch": "mj31",
+   "status": "ok"
+  },
+  {
+   "id": 2414,
+   "key": "guangning",
+   "name": "广宁综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/20190507/CSxn2iTfjN1557201548.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2440,
+   "key": "huazhou",
+   "name": "化州综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-06/723fc5b046730994OSS1592205076.png",
+   "branch": "mj40",
+   "status": "ok"
+  },
+  {
+   "id": 2441,
+   "key": "heshan",
+   "name": "鹤山综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-06/b8e253dd9c098014OSS1591163325.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2445,
+   "key": "lianjiang",
+   "name": "廉江台",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2019-11/049900f642df3b88OSS1574676988.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2447,
+   "key": "yingde",
+   "name": "英德新闻综合频道",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/2019/12/06/ETrfy2PH6t1575608278.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2450,
+   "key": "puning",
+   "name": "普宁台",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2023-01/f1d4f9e8d241b8a2OSS1674319269.jpeg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2455,
+   "key": "lianzhou",
+   "name": "连州综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-01/153de97c85536c19OSS1578661575.jpeg",
+   "branch": "mj9",
+   "status": "ok"
+  },
+  {
+   "id": 2458,
+   "key": "yangchun",
+   "name": "阳春综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf0/mc/2026/06/09/222_7r0el0d199b.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2462,
+   "key": "huaiji",
+   "name": "怀集综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-09/e9bd46450c6dc848OSS1601288599.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2465,
+   "key": "luhe",
+   "name": "陆河县广播电视台",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-04/9edb3f6abce0a0feOSS1586337599.png",
+   "branch": "mj1021",
+   "status": "ok"
+  },
+  {
+   "id": 2470,
+   "key": "huiyang",
+   "name": "惠阳电视台",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2023-01/9303e8e4573aa5a9OSS1674309130.png",
+   "branch": "mj21",
+   "status": "ok"
+  },
+  {
+   "id": 2471,
+   "key": "xinyi",
+   "name": "信宜综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-08/8885848dfc1f88e0OSS1596697561.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2476,
+   "key": "yangxi",
+   "name": "阳西综合",
+   "group": "广东市县",
+   "logo": "https://yangxi-p2-cloud.itouchtv.cn/upload/pf0/mc/2026/07/10/222_3l4nm5lj1qk.png",
+   "branch": "mj27",
+   "status": "ok"
+  },
+  {
+   "id": 2479,
+   "key": "taishan",
+   "name": "台山台",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-08/52d1a30c747ad540OSS1598606959.jpg",
+   "branch": "mj1025",
+   "status": "ok"
+  },
+  {
+   "id": 2488,
+   "key": "suixi",
+   "name": "遂溪台",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf0/mc/2026/06/09/222_6g33rtj9aeb.jpg",
+   "branch": "mj1019",
+   "status": "ok"
+  },
+  {
+   "id": 2490,
+   "key": "xinhui",
+   "name": "新会综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf0/mc/2026/08/05/222_2r938nbh528.png",
+   "branch": "mj21",
+   "status": "ok"
+  },
+  {
+   "id": 2491,
+   "key": "luoding",
+   "name": "罗定综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2021-04/acfb3776ddd26bfeOSS1618916043.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2497,
+   "key": "dongyuan",
+   "name": "东源频道",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2021-01/2ac102d50d3d2e5eOSS1609751102.png",
+   "branch": "mj40",
+   "status": "ok"
+  },
+  {
+   "id": 2499,
+   "key": "wuchuan",
+   "name": "吴川综合",
+   "group": "广东市县",
+   "logo": "https://wuchuan-p2-cloud.itouchtv.cn/upload/pf0/mc/2026/08/05/222_2k5na2oek3l.png",
+   "branch": "mj25",
+   "status": "ok"
+  },
+  {
+   "id": 2503,
+   "key": "lechang",
+   "name": "乐昌电视台",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2023-01/cde9ef9130443841OSS1674318556.png",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2520,
+   "key": "lianping",
+   "name": "连平台",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2021-08/48a932b3666a2c68OSS1629363457.png",
+   "branch": "mj26",
+   "status": "ok"
+  },
+  {
+   "id": 2523,
+   "key": "chaoan",
+   "name": "潮安综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2022-04/d0c739da7b6b5555OSS1649992854.png",
+   "branch": "mj1110",
+   "status": "ok"
+  },
+  {
+   "id": 2574,
+   "key": "pingyuan",
+   "name": "平远综合",
+   "group": "广东市县",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/pf0/mc/2025-12/88965bcccb6a87b5OSS1765186785.png",
+   "branch": "mj1027",
+   "status": "ok"
+  },
+  {
+   "id": 2463,
+   "key": "gdyd",
+   "name": "广东移动",
+   "group": "其他频道",
+   "logo": "https://img2-cloud.itouchtv.cn/upload/new-mc/2020-03/65395e8b3ed64361OSS1583306426.jpg",
+   "branch": "mj4",
+   "status": "ok"
+  },
+  {
+   "id": 2578,
+   "key": "apec2026",
+   "name": "APEC2026(备)",
+   "group": "其他频道",
+   "logo": "",
+   "branch": "mj1097",
+   "status": "ok"
+  }
+ ],
+ "layout": {
+  "groups": [
+   "广东省级",
+   "广东市级",
+   "广东市县",
+   "其他频道"
+  ],
+  "channels": [
+   "gdws",
+   "gdzj",
+   "gdty",
+   "gdms",
+   "gdxw",
+   "jjkt",
+   "dawanqu_haiwai",
+   "dawanqu",
+   "gd4k",
+   "gdys",
+   "gdse",
+   "lingnanxiqu",
+   "gdws4k",
+   "guangzhou",
+   "guangzhou_news",
+   "shenzhen",
+   "chaozhou",
+   "zhongshan",
+   "maoming",
+   "jiangmen",
+   "yangjiang",
+   "shanwei",
+   "shaoguan",
+   "yunfu",
+   "dongguan",
+   "zhuhai",
+   "qingyuan",
+   "meizhou",
+   "yangjiang2",
+   "huizhou",
+   "puning",
+   "haifeng",
+   "luhe",
+   "huidong",
+   "huiyang",
+   "chaoan",
+   "kaiping",
+   "guangning",
+   "huazhou",
+   "heshan",
+   "lianjiang",
+   "yingde",
+   "lianzhou",
+   "yangchun",
+   "huaiji",
+   "xinyi",
+   "yangxi",
+   "taishan",
+   "suixi",
+   "xinhui",
+   "luoding",
+   "dongyuan",
+   "wuchuan",
+   "lechang",
+   "lianping",
+   "pingyuan",
+   "gdyd",
+   "apec2026"
+  ]
+ }
+}
